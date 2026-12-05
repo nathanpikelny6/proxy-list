@@ -2122,7 +2122,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | GDB:truffled | Scramjet | 247 |
+> | Proxy/Games | GDB:truffled | Scramjet | 246 |
 
 > [!IMPORTANT]
 > when visiting truffled on a google script (script.google.com) domain, the proxy likely won't work. most games are unaffected
@@ -2369,7 +2369,6 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 | | https://eco.potomacriversafetycommittee.org/ | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://johnson-education.noopinionnetwork.com/ | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://funstudying.crum-family.com/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://random.ranftl.org/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://pls-work-now.b-cdn.net/s | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://testsdf.confiarriendo.cl/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://usexecutivebranchinformation.govt.hu/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -13124,32 +13123,12 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | epoxy, libcurl, bare, GDB:selenite | Scramjet, Ultraviolet | 72 |
+> | Proxy/Games | epoxy, libcurl, bare, GDB:selenite | Scramjet, Ultraviolet | 52 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
 | Locked | Link | Found Date | Username | Password | Contributor |
 | - | - | - | - | - | - |
-| | https://originfastly.jsdelivr.net/gh/whosrogo/GalaxyV7-Static@main/app.svg?1 | 9/19/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://testingcf.jsdelivr.net/gh/whosrogo/GalaxyV7-Static@main/app.svg?1 | 9/19/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://originfastly.jsdelivr.net/gh/whosrogo/GalaxyV7-Static@main/app.svg?2 | 9/19/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://testingcf.jsdelivr.net/gh/whosrogo/GalaxyV7-Static@main/app.svg?2 | 9/19/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://originfastly.jsdelivr.net/gh/whosrogo/GalaxyV7-Static@main/app.svg?3 | 9/19/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://testingcf.jsdelivr.net/gh/whosrogo/GalaxyV7-Static@main/app.svg?3 | 9/19/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://originfastly.jsdelivr.net/gh/whosrogo/GalaxyV7-Static@main/app.svg?4 | 9/19/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://testingcf.jsdelivr.net/gh/whosrogo/GalaxyV7-Static@main/app.svg?4 | 9/19/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://originfastly.jsdelivr.net/gh/whosrogo/GalaxyV7-Static@main/app.svg?5 | 9/19/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://testingcf.jsdelivr.net/gh/whosrogo/GalaxyV7-Static@main/app.svg?5 | 9/19/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://originfastly.jsdelivr.net/gh/whosrogo/GalaxyV7-Static@main/app.svg?6 | 9/19/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://testingcf.jsdelivr.net/gh/whosrogo/GalaxyV7-Static@main/app.svg?6 | 9/19/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://originfastly.jsdelivr.net/gh/whosrogo/GalaxyV7-Static@main/app.svg?7 | 9/19/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://testingcf.jsdelivr.net/gh/whosrogo/GalaxyV7-Static@main/app.svg?7 | 9/19/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://originfastly.jsdelivr.net/gh/whosrogo/GalaxyV7-Static@main/app.svg?8 | 9/19/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://testingcf.jsdelivr.net/gh/whosrogo/GalaxyV7-Static@main/app.svg?8 | 9/19/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://originfastly.jsdelivr.net/gh/whosrogo/GalaxyV7-Static@main/app.svg?9 | 9/19/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://testingcf.jsdelivr.net/gh/whosrogo/GalaxyV7-Static@main/app.svg?9 | 9/19/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://originfastly.jsdelivr.net/gh/whosrogo/GalaxyV7-Static@main/app.svg?10 | 9/19/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://testingcf.jsdelivr.net/gh/whosrogo/GalaxyV7-Static@main/app.svg?10 | 9/19/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://substances.conduit.fyi/ | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://edu.eggvena.eu/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://edu.ekocleaner.ro/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
